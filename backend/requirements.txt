@@ -1,0 +1,30 @@
+# ---------------------------------------------------------------------------
+# BookSync backend runtime dependencies
+# Python 3.12+  (tested locally on Python 3.13)
+# Add new dependencies only through a team-agreed Pull Request.
+# ---------------------------------------------------------------------------
+
+# Web framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# Configuration & validation
+pydantic==2.10.4
+pydantic-settings==2.7.0
+email-validator==2.2.0
+
+# Database
+motor==3.6.0
+beanie==1.27.0
+pymongo==4.9.2
+tzdata==2024.2
+
+# Cache & background jobs
+redis==5.2.1
+celery==5.4.0
+
+# Security (JWT-ready foundation; auth endpoints are Student 2's module)
+PyJWT==2.10.1
+passlib==1.7.4
+bcrypt==4.0.1
